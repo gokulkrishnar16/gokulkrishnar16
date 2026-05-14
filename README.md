@@ -1,66 +1,76 @@
-# 👋 Hi, I'm Gokul Krishna R  
-**Aspiring Cybersecurity Professional | Ethical Hacker | CTF Enthusiast**
+# GOKUL KRISHNA R
+### SOC Analyst · Cybersecurity Professional
+
+📍 Aluva, Kochi, Kerala, India &nbsp;|&nbsp; 📞 +91 9846944858 &nbsp;|&nbsp; 📧 gokulkrishnar20011@outlook.com &nbsp;|&nbsp; [LinkedIn](#) &nbsp;|&nbsp; [GitHub](#)
 
 ---
 
-## 🛡️ About Me  
-I am a motivated **cybersecurity student** with hands-on experience in **vulnerability scanning**, **penetration testing**, and **Capture the Flag (CTF)** challenges. I am passionate about identifying system weaknesses, understanding exploit mechanics, and strengthening defensive security controls.
+## 👤 About Me
 
-I have practical exposure to tools such as **Nmap**, **Burp Suite**, **Metasploit**, **Hydra**, and **John the Ripper**, performing security assessments on Linux environments including **Kali Linux** and **Ubuntu**. My learning approach is driven by curiosity, experimentation, and real-world problem solving.
-
----
-
-## 🧩 Areas of Focus  
-- Vulnerability Assessment & Penetration Testing  
-- Network & Web Application Security  
-- Red Teaming & Exploitation  
-- System Hardening & Digital Forensics  
+Entry-level SOC Analyst with hands-on experience in vulnerability assessment, reconnaissance, web application testing, and security lab environments. Skilled in monitoring and analyzing security events using industry-standard tools within Linux-based environments. Passionate about incident detection, threat analysis, and continuous improvement in cybersecurity operations.
 
 ---
 
-## 🧰 Technical Skills & Tools  
+## 🛡️ Technical Skills
 
-### Operating Systems  
-- Windows  
-- Kali Linux  
-- Debian  
-- Ubuntu  
-
-### Security Tools  
-- Nmap  
-- Burp Suite  
-- Metasploit  
-- Hydra  
-- Nikto  
-- John the Ripper  
+| Security & Networking | Security Tools | Operating Systems |
+|---|---|---|
+| Vulnerability Assessment | Nmap | Kali Linux |
+| Network Scanning & Reconnaissance | Burp Suite | Ubuntu Linux |
+| Web Application Security Testing | Metasploit Framework | Windows |
+| Password Security Testing | Hydra | |
+| Basic Incident Analysis | John the Ripper | |
+| CTF Challenges | Wireshark | |
+| Network Protocol Fundamentals | | |
+| Authentication & Access Control | | |
 
 ---
 
-## 🎓 Education  
-- **M.E.S College, Kunnukara** (2019 – 2022)  
-- **Offenso Hackers Academy** (2025 – Present)  
+## 🔬 Cybersecurity Experience
 
-Currently building a strong foundation in **security fundamentals**, **networking**, and **ethical hacking** through hands-on labs and real-world scenarios.
-
----
-
-## 📊 GitHub Statistics  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gokulkrishnar16&show_icons=true&theme=radical&count_private=true&include_all_commits=true)  
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gokulkrishnar16&layout=compact&theme=radical)
+- 🔍 Performed network reconnaissance and service enumeration using **Nmap**
+- 🌐 Conducted web application testing using **Burp Suite** in controlled lab environments
+- 🔐 Practiced password auditing and credential attack simulations using **Hydra** and **John the Ripper**
+- 💥 Explored vulnerability validation concepts using **Metasploit Framework**
+- 🚩 Participated in **CTF exercises** to strengthen problem-solving and practical cybersecurity skills
 
 ---
 
-## 👁️ Profile Views  
-![Profile Views](https://komarev.com/ghpvc/?username=gokulkrishnar16&style=for-the-badge&color=blue)
+## 🚀 Projects
+
+### 🔑 Password Generator Web Application
+> A secure, client-side password generator built with HTML5, CSS, and JavaScript
+
+- Implemented customizable password policies — length, uppercase/lowercase, numbers, special symbols
+- Applied secure coding practices and client-side input validation
+- Generates passwords resistant to brute-force and dictionary attacks
+- Responsive and user-friendly interface
 
 ---
 
-## 📫 Connect with Me  
-- 📧 Email: gokulkrishnar16@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/gokul-krishna-r-06a45136a  
-- 🐙 GitHub: https://github.com/gokulkrishnar16  
+## 🏆 Achievements & Training
+
+- ✅ Completed **Pre Security Learning Path** — TryHackMe
+- 🎙️ Attended **"Think Like A Hacker"** webinar — Offenso Hackers Academy
+- 🎙️ Attended **"Steganography vs Cryptography – The Battle of Secret Keepers"** webinar — Offenso Hackers Academy
 
 ---
 
-> **“Hack to learn. Learn to secure.”**
+## 🎓 Education
+
+| Degree / Course | Institution | Period |
+|---|---|---|
+| **Cyber Security** | Offenso Hackers Academy | July 2025 – April 2026 |
+| **BSc in Psychology** | M G University, Kottayam | August 2019 – May 2022 |
+
+---
+
+## 🤝 Soft Skills
+
+`Analytical Thinking` &nbsp; `Attention to Detail` &nbsp; `Team Collaboration` &nbsp; `Problem Solving` &nbsp; `Time Management` &nbsp; `Continuous Learning`
+
+---
+
+<p align="center">
+  <i>"Security is not a product, but a process." — Bruce Schneier</i>
+</p>

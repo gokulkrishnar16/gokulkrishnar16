@@ -46,6 +46,20 @@ Entry-level SOC Analyst with hands-on experience in vulnerability assessment, re
 - Generates passwords resistant to brute-force and dictionary attacks
 - Responsive and user-friendly interface
 
+- ### Phishing Awareness Training – CodeAlpha Internship
+
+Developed a **Phishing Awareness Training** presentation as part of the **CodeAlpha Cyber Security Internship**. The project aims to educate users about phishing attacks, social engineering techniques, and cybersecurity best practices.
+
+**Key Features**
+- Explained the phishing attack lifecycle
+- Covered Email Phishing, Smishing, Vishing, and Spear Phishing
+- Demonstrated how to identify phishing emails and fake websites
+- Included phishing prevention and response techniques
+- Added an interactive quiz to reinforce learning
+
+**Tools Used**
+- Microsoft PowerPoint
+
 ---
 
 ## 🏆 Achievements & Training

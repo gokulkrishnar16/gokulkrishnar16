@@ -4,7 +4,6 @@
 
 **SOC Analyst · Cybersecurity & Linux Security Tooling**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gokulkrishna--gkr3.vercel.app-00FF9D?style=for-the-badge&logo=vercel&logoColor=090A0F)](https://gokulkrishna-gkr3.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gokulkrishnar16-38BDF8?style=for-the-badge&logo=linkedin&logoColor=090A0F)](https://www.linkedin.com/in/gokulkrishnar16/)
 [![Email](https://img.shields.io/badge/Email-Outlook-8B949E?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:gokulkrishnar20011@outlook.com)
 [![Location](https://img.shields.io/badge/Aluva%2C%20Kerala-India-1F2937?style=for-the-badge)](#)

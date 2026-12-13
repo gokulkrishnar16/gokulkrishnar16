@@ -1,3 +1,7 @@
+![Anime Cyber Setup](./anime-setup.gif)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00FF9D&vCenter=true&width=720&lines=whoami+%3A+Gokul+Krishna+R+(gokulkrishnar16);SOC+Analyst+%7C+Cybersecurity+%26+Linux+Security+Tooling;Building+Offline-First+Forensics+%26+Crypto+Utilities)](https://github.com/gokulkrishnar16)
+
 # Gokul Krishna R
 
 **SOC Analyst · Cybersecurity & Linux Security Tooling** · Aluva, Kerala, India
@@ -87,3 +91,5 @@ Privacy-first image metadata forensics web tool for inspecting what a photo reve
 ---
 
 > *"Security is not a product, but a process."* - Bruce Schneier
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090A0F,50:0F172A,100:00FF9D&height=100&section=footer&animation=twinkling)

@@ -69,11 +69,16 @@ Privacy-first image metadata forensics web tool for inspecting what a photo reve
 
 ---
 
-## Tech & Security Stack
+## Security & OS Stack
 
-![Tech Stack](https://skillicons.dev/icons?i=linux,kali,ubuntu,windows,python,js,html,css,git,vscode&theme=dark)
+**Security Tools**
 
-- **Security Tools:** `Nmap` · `Burp Suite` · `Wireshark` · `Metasploit` · `Hydra` · `John the Ripper`
+![Security Tools](./security-tools.gif)
+
+**Operating Systems**
+
+![Linux & Windows](./os-stack.gif)
+
 - **Core Domains:** Vulnerability Assessment · Network Reconnaissance · Web App Testing · Password Auditing · Incident Analysis · Access Control
 
 ---

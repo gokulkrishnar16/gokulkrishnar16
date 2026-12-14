@@ -7,7 +7,6 @@
 **SOC Analyst · Cybersecurity & Linux Security Tooling** · Aluva, Kerala, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokul-krishna-r-06a45136a/) [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=090A0F)](https://linktr.ee/gokulkrishnar) [![Email](https://img.shields.io/badge/Email-Outlook-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=38BDF8)](mailto:gokulkrishnar20011@outlook.com)
-
 ```console
 $ whoami
 gokulkrishnar16 : Entry-Level SOC Analyst & Security Tool Builder

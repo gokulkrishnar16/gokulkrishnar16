@@ -1,6 +1,6 @@
 ![Anime Cyber Setup](./anime-setup.gif)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00FF9D&vCenter=true&width=720&lines=whoami+%3A+Gokul+Krishna+R+(gokulkrishnar16);SOC+Analyst+%7C+Cybersecurity+%26+Linux+Security+Tooling;Building+Offline-First+Forensics+%26+Crypto+Utilities)](https://github.com/gokulkrishnar16)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00FF9D&vCenter=true&width=720&lines=whoami+%3A+Gokul+Krishna+R+;SOC+Analyst+%7C+Cybersecurity+%26+Linux+Security+Tooling;Building+Offline-First+Forensics+%26+Crypto+Utilities)](https://github.com/gokulkrishnar16)
 
 # Gokul Krishna R
 

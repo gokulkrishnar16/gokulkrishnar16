@@ -73,11 +73,11 @@ Privacy-first image metadata forensics web tool for inspecting what a photo reve
 
 **Security Tools**
 
-![Security Tools](./security-tools.gif)
+![Security Tools](./security-tools.svg)
 
 **Operating Systems**
 
-![Linux & Windows](./os-stack.gif)
+![Linux & Windows](./os-stack.svg)
 
 - **Core Domains:** Vulnerability Assessment · Network Reconnaissance · Web App Testing · Password Auditing · Incident Analysis · Access Control
 

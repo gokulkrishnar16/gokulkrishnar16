@@ -1,7 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00FF9D&vCenter=true&width=720&lines=whoami+%3A+Gokul+Krishna+R+;SOC+Analyst+%7C+Cybersecurity+%26+Linux+Security+Tooling;Building+Offline-First+Forensics+%26+Crypto+Utilities)](https://github.com/gokulkrishnar16)
 
-**SOC Analyst · Cybersecurity & Linux Security Tooling** · Aluva, Kerala, India
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokul-krishna-r-06a45136a/) [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=090A0F)](https://linktr.ee/gokulkrishnar) [![Email](https://img.shields.io/badge/Email-Outlook-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=38BDF8)](mailto:gokulkrishnar20011@outlook.com)
 ```console
 $ whoami
